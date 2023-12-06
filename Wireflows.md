@@ -11,7 +11,7 @@ Foto voorbeeld:
 
 # Wireflow 2
 
-Ik heb de wireflow van [User Story 1](https://github.com/lemuelmgsn/fix-the-flow-wireflow/wiki/User-stories#user-story-2) geschetst op papier.
+Ik heb de wireflow van [User Story 2](https://github.com/lemuelmgsn/fix-the-flow-wireflow/wiki/User-stories#user-story-2) geschetst op papier.
 
 ![7e247b5f-2c85-4798-beae-ce90d2c36bcc](https://github.com/lemuelmgsn/fix-the-flow-wireflow/assets/144004180/eced42a8-3422-4651-8a13-36788da1f4c4)
 
